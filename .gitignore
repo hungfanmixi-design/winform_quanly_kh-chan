@@ -1,0 +1,17 @@
+.vs/
+bin/
+obj/
+
+*.user
+*.suo
+*.log
+*.cache
+
+tools/report_render/
+tools/report_render_word/
+
+*.tmp
+*.bak
+~$*.docx
+Thumbs.db
+Desktop.ini
